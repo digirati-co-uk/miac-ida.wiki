@@ -7,7 +7,13 @@ Welcome to the miac-ida wiki!
 * create new Collection
 * add to Collection
 * create Transcription
-* create new note on Image (how many types are there?)
+* create new note on Image
+ * School
+ * Tribe
+ * Organisation
+ * Place
+ * Person
+ * "Tag"
 * create new user account
 * new data import (?)
 * create new topic
