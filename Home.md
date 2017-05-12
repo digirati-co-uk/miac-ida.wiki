@@ -5,7 +5,11 @@ Welcome to the miac-ida wiki!
 
 * create new Unit
 * create new Collection
-* add transcription
-* add note to image (types?)
+* add to Collection
+* create Transcription
+* create new note on Image (how many types are there?)
 * create new user account
-* new data import
+* new data import (?)
+* create new topic
+* merge messy topics
+
