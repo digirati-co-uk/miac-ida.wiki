@@ -8,12 +8,12 @@ Welcome to the miac-ida wiki!
 * add to Collection
 * create Transcription
 * create new note on Image
- * School
- * Tribe
- * Organisation
- * Place
- * Person
- * "Tag"
+  * School
+  * Tribe
+  * Organisation
+  * Place
+  * Person
+  * "Tag"
 * create new user account
 * new data import (?)
 * create new topic
